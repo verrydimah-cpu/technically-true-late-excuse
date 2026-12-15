@@ -4,8 +4,8 @@
 import os
 
 LINE = (
-    "Sorry, I was here at 8:52 — the elevator insisted on stopping "
-    "at every floor to pick up witnesses."
+    "Sorry, I arrived at 8:52 — the elevator stopped "
+    "at every floor, collecting witnesses."
 )
 
 
